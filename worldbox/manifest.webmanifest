@@ -1,0 +1,12 @@
+{
+  "name": "上帝模拟器（离线版）",
+  "short_name": "上帝模拟器",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#151a14",
+  "theme_color": "#151a14",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
